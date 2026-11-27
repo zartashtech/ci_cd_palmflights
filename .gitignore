@@ -11,3 +11,7 @@ recaptcha-secret.php
 .env
 .env.*
 !.env.example
+
+# Runtime logs (they can hold tokens or visitor data): never tracked
+*.log
+error_log
