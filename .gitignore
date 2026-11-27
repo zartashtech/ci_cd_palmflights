@@ -1,12 +1,13 @@
 # Local DB configuration — do not commit credentials
-global.php
-/connection-db.php
-/global.php
-/livesearch.php
 
 # reCAPTCHA Secret Configuration — do not commit credentials
 recaptcha-secret.php
-/emails-files/vr3-recaptcha/recaptcha-secret.php
+/public/emails-files/vr3-recaptcha/recaptcha-secret.php
 .env
 *.local.php
 
+# Environment variables: every secret of the site lives in .env (read by env-loader.php), never in git.
+# .env.example is the committed template (key names only).
+.env
+.env.*
+!.env.example
